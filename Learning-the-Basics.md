@@ -61,7 +61,7 @@ There are a few related open-source projects started by collaborators, and other
 
 **Molecular Renderer**
 https://github.com/philipturner/molecular-renderer
-Written by Phillip Turner, one of our external collaborators, what started as an alternative method for rendering large molecular models (real-time raytracing with ambient occlusion) now supports MM4 molecular dynamics simulations, and some limited editing operations.
+Written by Philip Turner, one of our external collaborators, what started as an alternative method for rendering large molecular models (real-time raytracing with ambient occlusion) now supports MM4 molecular dynamics simulations, and some limited editing operations.
 
 **GFN-FF force field**
 https://github.com/grimme-lab/xtb
