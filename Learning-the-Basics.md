@@ -56,7 +56,7 @@ There is also this (simplistic, nonphysical) animation of how a desktop-scale na
 
 https://www.youtube.com/watch?v=zqyZ9bFl_qg
 
-### Our projects
+### Other projects
 There are a few related open-source projects started by collaborators, and other preexisting work that we think might be relevant:
 
 **Molecular Renderer**
