@@ -224,4 +224,4 @@ TypeScript + Bun provides the best balance of rapid iteration, AI code quality, 
 
 A key disadvantage of the TypeScript approach is that AI-generated programs cannot be manually edited in the atomCAD editor like node networks can. We can bridge this gap using **editable bindings**—explicit `editable*()` helper functions that mark values as gadget-controllable. When the user drags a viewport handle, the TypeScript source is patched and the script re-executes automatically.
 
-See [Smart Editor Integration](./smart_editor_integration.md) for the full design.
+See [Smart Editor Integration](https://github.com/atomCAD/atomCAD/blob/main/doc/smart_editor_integration.md) for the full design.
